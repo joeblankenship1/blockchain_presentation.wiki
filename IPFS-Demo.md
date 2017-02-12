@@ -60,6 +60,10 @@
 
     ipfs mount
 
+## open up webUI
+
+    http://localhost:5001/webui
+
 ## Build a website on IPFS
 
     ipfs add -r site/
