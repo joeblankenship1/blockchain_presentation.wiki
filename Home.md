@@ -1,1 +1,5 @@
-Welcome to the blockchain_presentation wiki!
+# Hello all!
+
+Follow these directions to install IPFS:
+
+    https://ipfs.io/docs/install/
